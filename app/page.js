@@ -31,7 +31,7 @@ export default function Page() {
             </p>
             <div className="flex flex-wrap gap-4 items-center justify-center">
               <Button asChild size="lg" className="rounded-full h-12 px-8">
-                <Link target="_blank" href="https://github.com/am-abdulmueed/tailwind-bg">
+                <Link target="_blank" href="https://github.com/am-abdulmueed/tilwind-background">
                   Star on GitHub
                 </Link>
               </Button>

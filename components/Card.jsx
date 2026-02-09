@@ -39,7 +39,7 @@ export default function Card(props) {
     };
 
     return (
-        <div className="group relative min-h-[300px] w-full overflow-hidden rounded-xl border shadow-sm transition-all hover:shadow-md hover:ring-2 hover:ring-indigo-500/20 isolate">
+        <div className="group relative min-h-[300px] w-full overflow-hidden rounded-xl border shadow-sm transition-all hover:shadow-md hover:ring-2 hover:ring-indigo-500/20 isolate bg-white dark:bg-slate-950">
             <div className="absolute z-50 flex items-center justify-end w-full gap-2 top-0 p-4 opacity-0 transition-opacity group-hover:opacity-100 pointer-events-none">
                 <Button className="h-8 text-xs font-medium shadow-sm backdrop-blur-md bg-white/90 hover:bg-white text-slate-900 border-white/20 pointer-events-auto" size="sm" onClick={prev}>Preview</Button>
                 <Button className="h-8 text-xs font-medium shadow-sm backdrop-blur-md bg-black/80 hover:bg-black text-white border-transparent pointer-events-auto" variant="secondary" size="sm" onClick={copy}>Copy</Button>
